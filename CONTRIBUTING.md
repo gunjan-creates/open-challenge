@@ -7,16 +7,16 @@ Thank you for your interest in contributing to the API Management System! We wel
 1. Fork the repository
 2. Clone your fork: `git clone https://github.com/your-username/api-management-system.git`
 3. Create a new branch: `git checkout -b feature/your-feature-name`
-4. Make your changes
-5. Test your changes thoroughly
-6. Commit your changes: `git commit -m "Add your commit message"`
+4. Make your changes 
+5. Test your changes thoroughly 
+6. Commit your changes: `git commit -m "Add your commit message"`  
 7. Push to your fork: `git push origin feature/your-feature-name`
-8. Create a Pull Request
-
-## Development Setup
-
+8. Create a Pull Request     
+  
+## Development Setup  
+ 
 ### Backend
-```bash
+```bash 
 cd backend
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
@@ -39,7 +39,7 @@ npm start
 
 - **Python**: Follow PEP 8 guidelines
 - **JavaScript/React**: Use ES6+ syntax, functional components with hooks
-- Write clear, descriptive commit messages
+- Write clear, descriptive commit messages 
 - Add comments for complex logic
 - Keep functions small and focused
 
